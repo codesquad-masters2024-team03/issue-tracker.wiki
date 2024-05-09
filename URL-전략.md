@@ -4,9 +4,9 @@
 |행위 | 메서드| URL|
 |-- | --| --|
 |전체 목록 조회 | GET| /members|
-|등록/생성 | PUT| /members|
+|등록/생성 | POST| /members|
 |조회 | GET| /members/{id}|  
-|수정 | PATCH| /members/{id}|
+|수정 | PUT| /members/{id}|
 |삭제 | DELETE| /members/{id}|
 
 *issue 열기와 닫기는 post
