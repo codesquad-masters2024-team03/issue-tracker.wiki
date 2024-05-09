@@ -2,6 +2,7 @@
 
 
 |행위 | 메서드| URL|
+|-- | --| --|
 |전체 목록 조회 | GET| /members|
 |등록 | POST| /members|
 |조회 | GET| /members/{id}|  
