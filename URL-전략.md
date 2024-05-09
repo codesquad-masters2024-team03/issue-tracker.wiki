@@ -10,3 +10,5 @@
 |삭제 | DELETE| /members/{id}|
 
 *issue 열기와 닫기는 post
+- 열기 -> POST /issues/open
+- 닫기 -> POST /isseus/close
