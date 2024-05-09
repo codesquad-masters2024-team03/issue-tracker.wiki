@@ -1,0 +1,9 @@
+*url은 소문자로 작성
+
+
+|행위 | 메서드| URL|
+|전체 목록 조회 | GET| /members|
+|등록 | POST| /members|
+|조회 | GET| /members/{id}|  
+|수정 | PATCH| /members/{id}|
+|삭제 | DELETE| /members/{id}|
