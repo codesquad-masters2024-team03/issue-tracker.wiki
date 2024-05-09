@@ -12,3 +12,7 @@
 *issue 열기와 닫기는 post
 - 열기 -> POST /issues/open
 - 닫기 -> POST /isseus/close
+
+*현재 상태를 수정
+- 유저 로그인 ->POST /members/login
+- 유저 로그아웃 ->POST /members/logout
