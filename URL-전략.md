@@ -1,4 +1,5 @@
 # url은 소문자로 작성할 것
+## [예시]
 
 |행위 | 메서드| URL|
 |-- | --| --|
@@ -7,3 +8,4 @@
 |조회 | GET| /members/{id}|  
 |수정 | PATCH| /members/{id}|
 |삭제 | DELETE| /members/{id}|
+
