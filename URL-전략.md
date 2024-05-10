@@ -31,7 +31,7 @@
 |행위 | 메서드| URL|
 |-- | --| --|
 |생성 | POST| /comments|
-|편집 | PATCH| /comments|
+|편집 | PUT| /comments|
 
 ## [라벨]
 
