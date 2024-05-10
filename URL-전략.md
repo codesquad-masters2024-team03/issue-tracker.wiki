@@ -33,6 +33,15 @@
 |생성 | POST| /comments|
 |편집 | PATCH| /comments|
 
+## [라벨]
+
+|행위 | 메서드| URL|
+|-- | --| --|
+|생성 | POST| /labels|
+|수정 | PUT| /labels|
+|삭제 | DELETE | /labels|  
+|목록 | GET| /labels|
+
 
 *issue 열기와 닫기는 post
 - 열기 -> POST /issues/open
