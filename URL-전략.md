@@ -26,6 +26,12 @@
 |제목 편집 | PUT| /issues/title|
 |이슈 상세 가져오기 | GET| /issues/{id}|
 
+## [코멘트]
+
+|행위 | 메서드| URL|
+|-- | --| --|
+|생성 | POST| /comments|
+|편집 | PATCH| /comments|
 
 
 *issue 열기와 닫기는 post
