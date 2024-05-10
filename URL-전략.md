@@ -38,8 +38,8 @@
 |행위 | 메서드| URL|
 |-- | --| --|
 |생성 | POST| /labels|
-|수정 | PUT| /labels|
-|삭제 | DELETE | /labels|  
+|수정 | PUT| /labels/{id}|
+|삭제 | DELETE | /labels/{id}|  
 |목록 | GET| /labels|
 
 
