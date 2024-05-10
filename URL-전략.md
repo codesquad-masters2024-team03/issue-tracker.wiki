@@ -9,6 +9,25 @@
 |수정 | PUT| /members/{id}|
 |삭제 | DELETE| /members/{id}|
 
+
+## [이슈]
+
+
+|행위 | 메서드| URL|
+|-- | --| --|
+|목록 조회하기(필터하기) | GET| /issues?filter={필터링 문자열(ex: is:issue is:open)}|
+|이슈 개수 가져오기 | GET| /issue/count?flag={open/close/all}|
+|열기 | POST| /issues/open|  
+|닫기 | POST| /issues/close|
+|생성 | DELETE| /issues|
+|담당자 추가 | POST| /issues/assignee|
+|레이블 추가 | POST| /issues/labels|
+|마일스톤 지정하기 | PATCH| /issues/milestone|
+|제목 편집 | PUT| /issues/title|
+|이슈 상세 가져오기 | GET| /issues/{id}|
+
+
+
 *issue 열기와 닫기는 post
 - 열기 -> POST /issues/open
 - 닫기 -> POST /isseus/close
