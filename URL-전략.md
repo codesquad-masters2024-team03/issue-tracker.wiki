@@ -12,7 +12,6 @@
 
 ## [이슈]
 
-
 |행위 | 메서드| URL|
 |-- | --| --|
 |목록 조회하기(필터하기) | GET| /issues?filter={필터링 문자열(ex: is:issue is:open)}|
@@ -41,6 +40,35 @@
 |수정 | PUT| /labels/{id}|
 |삭제 | DELETE | /labels/{id}|  
 |목록 | GET| /labels|
+
+## [회원]
+|행위 | 메서드| URL|
+|-- | --| --|
+|회원가입 | POST| /members|
+|정보 수정 | PUT| /members/{id}|
+|탈퇴 | DELETE| /members/{id}|  
+|로그인 | POST| /members/login|
+|로그아웃 | POST| /members/logout|
+|프로필 보기 | GET| /members/{id}|
+
+## [회원]
+|행위 | 메서드| URL|
+|-- | --| --|
+|회원가입 | POST| /members|
+|정보 수정 | PUT| /members/{id}|
+|탈퇴 | DELETE| /members/{id}|  
+|로그인 | POST| /members/login|
+|로그아웃 | POST| /members/logout|
+|프로필 보기 | GET| /members/{id}|
+
+## [마일스톤]
+|행위 | 메서드| URL|
+|-- | --| --|
+|생성 | POST| /milestone|
+|수정 | PUT| /milestone/{id}|
+|삭제 | DELETE| /milestone/{id}|  
+|닫기 | POST| /milestones|
+|목록| GET| /milestones|
 
 
 *issue 열기와 닫기는 post
